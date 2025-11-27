@@ -1,0 +1,90 @@
+<html lang="pl"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Modne Bluzki</title>
+    <link rel="stylesheet" href="styles.css">
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="logo.png" alt="Modne Bluzki Logo">
+                </div>
+                <div class="nav-contact">
+                    <span>📧 kontakt@modnebluzki.pl</span>
+                    <span>📞 +48 123 456 789</span>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Kolekcja</a></li>
+                <li><a href="kontakt.html" class="active">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <h1>Skontaktuj się z nami</h1>
+                <p class="contact-intro">Masz pytania? Chętnie na nie odpowiemy!</p>
+
+                <form class="contact-form" id="contactForm">
+                    <!-- Imię i Nazwisko -->
+                    <div class="form-group">
+                        <label for="name">Imię i Nazwisko:</label>
+                        <input type="text" id="name" name="name" required="">
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="email">Adres E-mail:</label>
+                        <input type="email" id="email" name="email" required="">
+                    </div>
+
+                    <!-- Telefon -->
+                    <div class="form-group">
+                        <label for="phone">Telefon (format XXX-XXX-XXX):</label>
+                        <input type="tel" id="phone" name="phone" placeholder="XXX-XXX-XXX" pattern="[0-9]{3}-[0-9]{3}-[0-9]{3}">
+                    </div>
+
+                    <!-- Treść wiadomości -->
+                    <div class="form-group">
+                        <label for="message">Treść wiadomości:</label>
+                        <textarea id="message" name="message" rows="6" required=""></textarea>
+                    </div>
+
+                    <!-- Załącznik -->
+                    <div class="form-group">
+                        <label for="file">Dołącz plik (max 2MB):</label>
+                        <div class="file-input-wrapper">
+                            <input type="file" id="file" name="file" accept=".jpg,.jpeg,.png,.pdf,.doc,.docx">
+                            <label for="file" class="file-label">
+                                <span id="fileName">Nie wybrano pliku</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Przycisk wysyłania -->
+                    <button type="submit" class="btn-submit">Wyślij Wiadomość</button>
+                </form>
+
+                <!-- Informacja po wysłaniu -->
+                <div class="form-success" id="formSuccess">
+                    <p>✓ Dziękujemy! Wiadomość została wysłana.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 Modne Bluzki. Wszystkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+
+
+</body></html>

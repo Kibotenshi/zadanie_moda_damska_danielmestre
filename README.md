@@ -1,1 +1,0 @@
-# zadanie_moda_damska_danielmestre

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Szczegóły Produktu - Modne Bluzki</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="logo.png" alt="Modne Bluzki Logo">
+                </div>
+                <div class="nav-contact">
+                    <span>📧 kontakt@modnebluzki.pl</span>
+                    <span>📞 +48 123 456 789</span>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Kolekcja</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <section class="product-details">
+        <div class="container">
+
+            <a href="index.html" class="back-link">← Powrót do kolekcji</a>
+            
+            <div class="product-layout">
+
+                <div class="product-gallery">
+
+                    <div class="size-display-above-image">
+                        <p id="selectedSizeDisplay">Wybrany rozmiar: M</p>
+                    </div>
+                    
+                    <div class="main-image">
+                        <img id="mainProductImage" src="" alt="Produkt" class="wariant-1">
+                    </div>
+                    <div class="thumbnail-images" id="thumbnailContainer">
+    
+                    </div>
+                </div>
+
+                <div class="product-info-detail">
+                    <h1 id="productName">Bluzka Classic Fit</h1>
+                    <p class="product-price-detail" id="productPrice">89,99 PLN</p>
+                    
+                    <div class="product-description">
+                        <h3>Opis produktu</h3>
+                        <p>Klasyczna, elegancka bluzka wykonana z wysokiej jakości bawełny. Idealna na każdą okazję - od codziennych stylizacji po eleganckie wyjścia. Łatwa w pielęgnacji.</p>
+                    </div>
+                    <div class="product-option">
+                        <label>Wybierz Kolor:</label>
+                        <div class="color-options" id="colorOptionsContainer">
+                        </div>
+                    </div>
+                    <div class="product-option">
+                        <label>Rozmiar:</label>
+                        <div class="size-options">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                        </div>
+                    </div>
+                    <div class="product-option">
+                        <label>Tabela Wymiarów (Ciała):</label>
+                        <table class="size-table">
+                            <thead>
+                                <tr>
+                                    <th>Rozmiar</th>
+                                    <th>Obwód klatki (cm)</th>
+                                    <th>Długość (cm)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>XS</td>
+                                    <td>80 - 84</td>
+                                    <td>58</td>
+                                </tr>
+                                <tr>
+                                    <td>S</td>
+                                    <td>84 - 88</td>
+                                    <td>60</td>
+                                </tr>
+                                <tr>
+                                    <td>M</td>
+                                    <td>89 - 93</td>
+                                    <td>62</td>
+                                </tr>
+                                <tr>
+                                    <td>L</td>
+                                    <td>94 - 98</td>
+                                    <td>64</td>
+                                </tr>
+                                <tr>
+                                    <td>XL</td>
+                                    <td>99 - 103</td>
+                                    <td>66</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="product-option">
+                        <label>Ilość:</label>
+                        <div class="quantity-selector">
+                            <button class="qty-btn" id="decreaseQty">-</button>
+                            <input type="number" id="quantity" value="1" min="1" max="10">
+                            <button class="qty-btn" id="increaseQty">+</button>
+                        </div>
+                    </div>
+                    <button class="btn-add-to-cart" id="addToCartBtn">Dodaj do Koszyka</button>
+                    <div class="product-features">
+                        <ul>
+                            <li>✓ Darmowa dostawa od 200 PLN</li>
+                            <li>✓ 30 dni na zwrot</li>
+                            <li>✓ Materiał: 95% bawełna, 5% elastan</li>
+                            <li>✓ Można prać w pralce (30°C)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="cart-notification" id="cartNotification">
+        <p>✓ Produkt został dodany do koszyka!</p>
+    </div>
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Modne Bluzki. Wszystkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
